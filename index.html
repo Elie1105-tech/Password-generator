@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Mot de Passe Solide</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Générateur de Mot de Passe Solide</h1>
+        <div class="options">
+            <label for="length">Longueur (8-64) :</label>
+            <input type="number" id="length" min="8" max="64" value="16">
+
+            <div class="checkbox-group">
+                <label><input type="checkbox" id="uppercase" checked> Majuscules (A-Z)</label>
+                <label><input type="checkbox" id="lowercase" checked> Minuscules (a-z)</label>
+                <label><input type="checkbox" id="numbers" checked> Chiffres (0-9)</label>
+                <label><input type="checkbox" id="symbols" checked> Symboles (!@#$%^&*)</label>
+                <label><input type="checkbox" id="exclude-ambiguous"> Exclure caractères ambigus (l,1,I,o,0,O)</label>
+            </div>
+        </div>
+
+        <button id="generate">Générer</button>
+
+        <div id="password-display">Cliquez pour copier</div>
+        <div class="alert"></div>
+        <div id="strength-indicator">
+            <div id="strength-bar"></div>
+        </div>
+        <div id="strength-text"></div>
+    </div>
+</body>
+<script src="js/index.js"></script>
+
+</html>
